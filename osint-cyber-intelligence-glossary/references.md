@@ -6,7 +6,7 @@
 
 Version and access dates refer to the source edition. Definitions are editorial summaries; consult the linked specifications for authoritative wording.
 
-[Start here](README.md) · [Cyber Intelligence Glossary](glossary.md) · [Acronyms](acronyms.md) · [Frameworks & Examples](frameworks-and-examples.md)
+[Start here](README.md) · [OSINT & Cyber Intelligence Glossary](glossary.md) · [Acronyms](acronyms.md) · [Frameworks & Examples](frameworks-and-examples.md)
 
 ---
 

@@ -6,7 +6,7 @@
 
 Use these models and examples alongside the glossary to compare concepts and interpret evidence.
 
-[Start here](README.md) · [Cyber Intelligence Glossary](glossary.md) · [Acronyms](acronyms.md) · [References](references.md)
+[Start here](README.md) · [OSINT & Cyber Intelligence Glossary](glossary.md) · [Acronyms](acronyms.md) · [References](references.md)
 
 ---
 

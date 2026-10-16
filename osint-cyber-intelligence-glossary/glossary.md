@@ -1,8 +1,10 @@
 <a id="top"></a>
 
-# Cyber Intelligence Glossary
+# OSINT & Cyber Intelligence Glossary
 
 **2,023 definitions · 23 domains · English edition 1.0 · 16 October 2026**
+
+An A-Z glossary of open-source intelligence (OSINT), cyber threat intelligence, digital forensics, OPSEC, and cybersecurity terms.
 
 Find a term by letter or use your browser or editor search. The domain link beside each definition explains its subject context.
 

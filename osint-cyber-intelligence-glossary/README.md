@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<h1>Cyber Intelligence Glossary</h1>
+<h1>OSINT &amp; Cyber Intelligence Glossary</h1>
 <p>OSINT · DIGITAL INVESTIGATIONS · CYBERSECURITY</p>
-<p>A reference for the terms, acronyms, and analytical models used in investigative work.</p>
+<p>An A-Z glossary of open-source intelligence (OSINT), cyber threat intelligence, digital forensics, OPSEC, and cybersecurity terms.</p>
 
 **2,023 definitions · 23 domains · 358 acronyms**
 
@@ -18,7 +18,7 @@
 
 | Reference | What you will find |
 |:--|:--|
-| **[Cyber Intelligence Glossary](glossary.md)** | All 2,023 definitions in alphabetical tables, with the subject domain beside each term. |
+| **[OSINT & Cyber Intelligence Glossary](glossary.md)** | All 2,023 definitions in alphabetical tables, with the subject domain beside each term. |
 | **[Acronyms & Abbreviations](acronyms.md)** | 358 abbreviation labels, 359 expansions, and direct links to the corresponding definitions. |
 | **[Frameworks & Investigative Examples](frameworks-and-examples.md)** | 16 framework and taxonomy sections, 15 worked examples, diagrams, and an evidence register template. |
 | **[Sources & References](references.md)** | 36 source-register entries, edition dates, and editorial notes. |

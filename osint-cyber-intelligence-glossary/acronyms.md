@@ -6,7 +6,7 @@
 
 Look up an abbreviation and follow its entry link to the full definition.
 
-[Start here](README.md) · [Cyber Intelligence Glossary](glossary.md) · [Frameworks & Examples](frameworks-and-examples.md) · [References](references.md)
+[Start here](README.md) · [OSINT & Cyber Intelligence Glossary](glossary.md) · [Frameworks & Examples](frameworks-and-examples.md) · [References](references.md)
 
 ---
 
