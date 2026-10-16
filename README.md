@@ -45,7 +45,7 @@ Pick a field guide or manual for a deeper look, open the checklist to work throu
 
 ## Cyber Intelligence Glossary
 
-The **[Cyber Intelligence Glossary](glossary/README.md)** brings together 2,023 definitions across 23 domains, an acronym index, frameworks, investigative examples, and source references. Browse the full dictionary in alphabetical tables, with the subject context beside each term.
+The **[Cyber Intelligence Glossary](cyber-intelligence-glossary/README.md)** brings together 2,023 definitions across 23 domains, an acronym index, frameworks, investigative examples, and source references. Browse the full dictionary in alphabetical tables, with the subject context beside each term.
 
 ## Prompts
 
@@ -63,7 +63,7 @@ A place for reusable **[OSINT agent skills](agent-skills/README.md)**. Empty for
 | Go deeper into media analysis | [Digital Media Authenticity, Provenance & Forensics](./field-guides/digital-media-authenticity-provenance-field-guide.md) |
 | Plan source discovery and evidence collection | [OSINT Source Discovery & Pivot Engineering](./field-guides/osint-source-discovery-pivot-engineering-fieldbook.md) |
 | Set up your OPSEC | [Paranoid OPSEC Manual](manuals/paranoid-opsec-manual.md) |
-| Look up an investigation or cybersecurity term | [Cyber Intelligence Glossary](glossary/README.md) |
+| Look up an investigation or cybersecurity term | [Cyber Intelligence Glossary](cyber-intelligence-glossary/README.md) |
 | Prepare an investigation with a reusable prompt | [Investigation Prompts](prompts/README.md) |
 
 ## Repository Structure
@@ -78,7 +78,7 @@ osint-tradecraft/
 │   └── paranoid-opsec-manual.md
 ├── checklists/
 │   └── ai-detection-checklist.md
-├── glossary/
+├── cyber-intelligence-glossary/
 │   ├── README.md
 │   ├── glossary.md
 │   ├── acronyms.md
