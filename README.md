@@ -12,7 +12,7 @@
 [![Stars](https://img.shields.io/github/stars/osintshifu/osint-tradecraft?style=flat-square)](https://github.com/osintshifu/osint-tradecraft/stargazers)
 [![Forks](https://img.shields.io/github/forks/osintshifu/osint-tradecraft?style=flat-square)](https://github.com/osintshifu/osint-tradecraft/forks)
 
-[Advanced Field Guides](#advanced-field-guides) · [Manuals](#manuals) · [Checklists](#checklists) · [Prompts](#prompts) · [Agent Skills](#agent-skills) · [Start Here](#start-here) · [Related Projects](#related-projects)
+[Advanced Field Guides](#advanced-field-guides) · [Manuals](#manuals) · [Checklists](#checklists) · [Cyber Intelligence Glossary](#cyber-intelligence-glossary) · [Prompts](#prompts) · [Agent Skills](#agent-skills) · [Start Here](#start-here) · [Related Projects](#related-projects)
 
 </div>
 
@@ -20,9 +20,9 @@
 
 ## Overview
 
-**OSINT Tradecraft** is a collection of field guides, manuals, checklists, and reusable investigation prompts for OSINT, media verification, cyber intelligence, and operational security. Built for investigators, journalists, researchers, and anyone who needs to check what they find and protect how they work.
+**OSINT Tradecraft** is a collection of field guides, manuals, checklists, a glossary, and reusable investigation prompts for OSINT, media verification, cyber intelligence, and operational security. Built for investigators, journalists, researchers, and anyone who needs to check what they find and protect how they work.
 
-Pick a field guide or manual for a deeper look, open the checklist to work through a piece of content, or choose a prompt for a research task. Everything is Markdown, ready to read on GitHub or keep locally.
+Pick a field guide or manual for a deeper look, open the checklist to work through a piece of content, look up a term in the glossary, or choose a prompt for a research task. Everything is Markdown, ready to read on GitHub or keep locally.
 
 ## Advanced Field Guides
 
@@ -43,6 +43,10 @@ Pick a field guide or manual for a deeper look, open the checklist to work throu
 |:--|:--|
 | **[AI Detection Checklist](checklists/ai-detection-checklist.md)** | Work through suspicious images, video, audio, and text with a checklist and links to useful tools. |
 
+## Cyber Intelligence Glossary
+
+The **[Cyber Intelligence Glossary](glossary/README.md)** brings together 2,023 definitions across 23 domains, an acronym index, frameworks, investigative examples, and source references. Browse the full dictionary in alphabetical tables, with the subject context beside each term.
+
 ## Prompts
 
 Reusable **[investigation prompts](prompts/README.md)** for OSINT, corporate intelligence, cyber threat intelligence, infrastructure research, and digital evidence analysis.
@@ -59,6 +63,7 @@ A place for reusable **[OSINT agent skills](agent-skills/README.md)**. Empty for
 | Go deeper into media analysis | [Digital Media Authenticity, Provenance & Forensics](./field-guides/digital-media-authenticity-provenance-field-guide.md) |
 | Plan source discovery and evidence collection | [OSINT Source Discovery & Pivot Engineering](./field-guides/osint-source-discovery-pivot-engineering-fieldbook.md) |
 | Set up your OPSEC | [Paranoid OPSEC Manual](manuals/paranoid-opsec-manual.md) |
+| Look up an investigation or cybersecurity term | [Cyber Intelligence Glossary](glossary/README.md) |
 | Prepare an investigation with a reusable prompt | [Investigation Prompts](prompts/README.md) |
 
 ## Repository Structure
@@ -73,6 +78,12 @@ osint-tradecraft/
 │   └── paranoid-opsec-manual.md
 ├── checklists/
 │   └── ai-detection-checklist.md
+├── glossary/
+│   ├── README.md
+│   ├── glossary.md
+│   ├── acronyms.md
+│   ├── frameworks-and-examples.md
+│   └── references.md
 ├── prompts/
 │   ├── README.md
 │   └── *.md
